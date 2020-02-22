@@ -1,4 +1,4 @@
-# sankarvedagiri.github.io
+# sankarvedagiri
 
 Welcome to my page. 
 
